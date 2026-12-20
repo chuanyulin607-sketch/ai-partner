@@ -9,7 +9,11 @@ __pycache__/
 *.pyc
 
 # nginx 目录（二进制、日志）
-static/
+static/nginx.exe
+static/logs/
+static/temp/
+static/contrib/
+static/docs/
 
 # IDE / 工具
 .idea/
