@@ -1,0 +1,16 @@
+# 虚拟环境
+.venv/
+
+# 环境变量与密钥（重要！）
+.env
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# nginx 目录（二进制、日志）
+static/
+
+# IDE / 工具
+.idea/
+.codeartsdoer/
