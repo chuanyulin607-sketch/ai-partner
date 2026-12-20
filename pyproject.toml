@@ -10,6 +10,6 @@ dependencies = [
     "pydantic-settings>=2.16.4",
     "pymysql>=1.2.4",
     "redis",
-    "sqlalchemy>=2.1.10",
+    "sqlalchemy[asyncio]>=2.1.10",
     "uvicorn>=0.57.0",
 ]
